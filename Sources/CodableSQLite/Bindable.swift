@@ -1,9 +1,16 @@
 import Foundation
 import SQLite3
 
+// Swift 6: Bindable must be Sendable since it crosses actor boundaries
+#if swift(>=6.0)
+public protocol Bindable: Sendable {
+    func bind(statement: OpaquePointer, index: Int32) -> Int32
+}
+#else
 public protocol Bindable {
     func bind(statement: OpaquePointer, index: Int32) -> Int32
 }
+#endif
 
 extension Bindable where Self: BinaryInteger {
     public func bind(statement: OpaquePointer, index: Int32) -> Int32 {

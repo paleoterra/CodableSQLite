@@ -8859,5 +8859,5400 @@
       "exceeds_200k_tokens": false
     },
     "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:17:53.173864",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.1438456499999994,
+        "total_duration_ms": 2872694,
+        "total_api_duration_ms": 591283,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 9997,
+        "total_output_tokens": 29655,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 10,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 62559,
+          "cache_read_input_tokens": 15452
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:17:53.180800",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.1438456499999994,
+        "total_duration_ms": 2872694,
+        "total_api_duration_ms": 591283,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 9997,
+        "total_output_tokens": 29655,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 10,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 62559,
+          "cache_read_input_tokens": 15452
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:17:53.944915",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.1438456499999994,
+        "total_duration_ms": 2873563,
+        "total_api_duration_ms": 591283,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 9997,
+        "total_output_tokens": 29655,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 10,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 62559,
+          "cache_read_input_tokens": 15452
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:17:53.953176",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.1438456499999994,
+        "total_duration_ms": 2873563,
+        "total_api_duration_ms": 591283,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 9997,
+        "total_output_tokens": 29655,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 10,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 62559,
+          "cache_read_input_tokens": 15452
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:17:57.425276",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.3909224999999994,
+        "total_duration_ms": 2877053,
+        "total_api_duration_ms": 604826,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10007,
+        "total_output_tokens": 30176,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 10,
+          "output_tokens": 521,
+          "cache_creation_input_tokens": 62559,
+          "cache_read_input_tokens": 15452
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:17:57.432733",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.3909224999999994,
+        "total_duration_ms": 2877053,
+        "total_api_duration_ms": 604826,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10007,
+        "total_output_tokens": 30176,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 10,
+          "output_tokens": 521,
+          "cache_creation_input_tokens": 62559,
+          "cache_read_input_tokens": 15452
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:01.623942",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.3909224999999994,
+        "total_duration_ms": 2881244,
+        "total_api_duration_ms": 604826,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10007,
+        "total_output_tokens": 30176,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 554,
+          "cache_read_input_tokens": 78011
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:01.631569",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.3909224999999994,
+        "total_duration_ms": 2881244,
+        "total_api_duration_ms": 604826,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10007,
+        "total_output_tokens": 30176,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 554,
+          "cache_read_input_tokens": 78011
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:02.670219",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.4179722999999993,
+        "total_duration_ms": 2882299,
+        "total_api_duration_ms": 609992,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10020,
+        "total_output_tokens": 30278,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 102,
+          "cache_creation_input_tokens": 554,
+          "cache_read_input_tokens": 78011
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:02.677911",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.4179722999999993,
+        "total_duration_ms": 2882299,
+        "total_api_duration_ms": 609992,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10020,
+        "total_output_tokens": 30278,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 102,
+          "cache_creation_input_tokens": 554,
+          "cache_read_input_tokens": 78011
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:06.147467",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.4179722999999993,
+        "total_duration_ms": 2885766,
+        "total_api_duration_ms": 609992,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10020,
+        "total_output_tokens": 30278,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 475,
+          "cache_read_input_tokens": 78565
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:06.154857",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.4179722999999993,
+        "total_duration_ms": 2885766,
+        "total_api_duration_ms": 609992,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10020,
+        "total_output_tokens": 30278,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 475,
+          "cache_read_input_tokens": 78565
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:06.662512",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.445162049999999,
+        "total_duration_ms": 2886284,
+        "total_api_duration_ms": 613910,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10033,
+        "total_output_tokens": 30398,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 120,
+          "cache_creation_input_tokens": 475,
+          "cache_read_input_tokens": 78565
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:06.670129",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.445162049999999,
+        "total_duration_ms": 2886284,
+        "total_api_duration_ms": 613910,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10033,
+        "total_output_tokens": 30398,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 120,
+          "cache_creation_input_tokens": 475,
+          "cache_read_input_tokens": 78565
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:10.523476",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.445162049999999,
+        "total_duration_ms": 2890154,
+        "total_api_duration_ms": 613910,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10033,
+        "total_output_tokens": 30398,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 407,
+          "cache_read_input_tokens": 79040
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:10.531694",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.445162049999999,
+        "total_duration_ms": 2890154,
+        "total_api_duration_ms": 613910,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10033,
+        "total_output_tokens": 30398,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 407,
+          "cache_read_input_tokens": 79040
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:10.927209",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.472044299999999,
+        "total_duration_ms": 2890569,
+        "total_api_duration_ms": 618245,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10046,
+        "total_output_tokens": 30505,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 107,
+          "cache_creation_input_tokens": 407,
+          "cache_read_input_tokens": 79040
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:10.935204",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.472044299999999,
+        "total_duration_ms": 2890569,
+        "total_api_duration_ms": 618245,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10046,
+        "total_output_tokens": 30505,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 107,
+          "cache_creation_input_tokens": 407,
+          "cache_read_input_tokens": 79040
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:14.942357",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.472044299999999,
+        "total_duration_ms": 2894569,
+        "total_api_duration_ms": 618245,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10046,
+        "total_output_tokens": 30505,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 2068,
+          "cache_read_input_tokens": 79447
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:14.950095",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.472044299999999,
+        "total_duration_ms": 2894569,
+        "total_api_duration_ms": 618245,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10046,
+        "total_output_tokens": 30505,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 2068,
+          "cache_read_input_tokens": 79447
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:15.923761",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.505247399999999,
+        "total_duration_ms": 2895553,
+        "total_api_duration_ms": 623096,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10059,
+        "total_output_tokens": 30610,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 105,
+          "cache_creation_input_tokens": 2068,
+          "cache_read_input_tokens": 79447
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:15.932122",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.505247399999999,
+        "total_duration_ms": 2895553,
+        "total_api_duration_ms": 623096,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10059,
+        "total_output_tokens": 30610,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 105,
+          "cache_creation_input_tokens": 2068,
+          "cache_read_input_tokens": 79447
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:19.601304",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.505247399999999,
+        "total_duration_ms": 2899214,
+        "total_api_duration_ms": 623096,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10059,
+        "total_output_tokens": 30610,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 314,
+          "cache_read_input_tokens": 81515
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:19.609324",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.505247399999999,
+        "total_duration_ms": 2899214,
+        "total_api_duration_ms": 623096,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10059,
+        "total_output_tokens": 30610,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 314,
+          "cache_read_input_tokens": 81515
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:20.125882",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.532433399999999,
+        "total_duration_ms": 2899759,
+        "total_api_duration_ms": 627253,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10072,
+        "total_output_tokens": 30711,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 101,
+          "cache_creation_input_tokens": 314,
+          "cache_read_input_tokens": 81515
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:20.134762",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.532433399999999,
+        "total_duration_ms": 2899759,
+        "total_api_duration_ms": 627253,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10072,
+        "total_output_tokens": 30711,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 101,
+          "cache_creation_input_tokens": 314,
+          "cache_read_input_tokens": 81515
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:23.089477",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2902737,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 76,
+          "cache_creation_input_tokens": 269,
+          "cache_read_input_tokens": 81829
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:23.097193",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2902737,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 76,
+          "cache_creation_input_tokens": 269,
+          "cache_read_input_tokens": 81829
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:23.331828",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2902977,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 76,
+          "cache_creation_input_tokens": 269,
+          "cache_read_input_tokens": 81829
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:23.340438",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2902977,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 76,
+          "cache_creation_input_tokens": 269,
+          "cache_read_input_tokens": 81829
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:23.469336",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2903118,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 76,
+          "cache_creation_input_tokens": 269,
+          "cache_read_input_tokens": 81829
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:23.477767",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2903118,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 13,
+          "output_tokens": 76,
+          "cache_creation_input_tokens": 269,
+          "cache_read_input_tokens": 81829
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:27.358510",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2906972,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 644,
+          "cache_read_input_tokens": 82098
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:27.366507",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.559169849999999,
+        "total_duration_ms": 2906972,
+        "total_api_duration_ms": 630411,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10085,
+        "total_output_tokens": 30787,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 644,
+          "cache_read_input_tokens": 82098
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:27.999579",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.587945249999999,
+        "total_duration_ms": 2907632,
+        "total_api_duration_ms": 634914,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10097,
+        "total_output_tokens": 30900,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 113,
+          "cache_creation_input_tokens": 644,
+          "cache_read_input_tokens": 82098
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:28.007457",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.587945249999999,
+        "total_duration_ms": 2907632,
+        "total_api_duration_ms": 634914,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10097,
+        "total_output_tokens": 30900,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 113,
+          "cache_creation_input_tokens": 644,
+          "cache_read_input_tokens": 82098
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:32.683455",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.587945249999999,
+        "total_duration_ms": 2912326,
+        "total_api_duration_ms": 634914,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10097,
+        "total_output_tokens": 30900,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 316,
+          "cache_read_input_tokens": 82742
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:32.691903",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.587945249999999,
+        "total_duration_ms": 2912326,
+        "total_api_duration_ms": 634914,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10097,
+        "total_output_tokens": 30900,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 316,
+          "cache_read_input_tokens": 82742
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:33.428613",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.615788849999999,
+        "total_duration_ms": 2913063,
+        "total_api_duration_ms": 640328,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10109,
+        "total_output_tokens": 31020,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 120,
+          "cache_creation_input_tokens": 316,
+          "cache_read_input_tokens": 82742
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:33.438039",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.615788849999999,
+        "total_duration_ms": 2913063,
+        "total_api_duration_ms": 640328,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10109,
+        "total_output_tokens": 31020,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 120,
+          "cache_creation_input_tokens": 316,
+          "cache_read_input_tokens": 82742
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:44.458688",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.615788849999999,
+        "total_duration_ms": 2924070,
+        "total_api_duration_ms": 640328,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10109,
+        "total_output_tokens": 31020,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 777,
+          "cache_read_input_tokens": 83058
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:44.468198",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.615788849999999,
+        "total_duration_ms": 2924070,
+        "total_api_duration_ms": 640328,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10109,
+        "total_output_tokens": 31020,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 777,
+          "cache_read_input_tokens": 83058
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:48.654047",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.653225999999999,
+        "total_duration_ms": 2928272,
+        "total_api_duration_ms": 655424,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10121,
+        "total_output_tokens": 31658,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 638,
+          "cache_creation_input_tokens": 777,
+          "cache_read_input_tokens": 83058
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:48.662872",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.653225999999999,
+        "total_duration_ms": 2928272,
+        "total_api_duration_ms": 655424,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10121,
+        "total_output_tokens": 31658,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 638,
+          "cache_creation_input_tokens": 777,
+          "cache_read_input_tokens": 83058
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:52.856204",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.653225999999999,
+        "total_duration_ms": 2932469,
+        "total_api_duration_ms": 655424,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10121,
+        "total_output_tokens": 31658,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 681,
+          "cache_read_input_tokens": 83835
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:52.865298",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.653225999999999,
+        "total_duration_ms": 2932469,
+        "total_api_duration_ms": 655424,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10121,
+        "total_output_tokens": 31658,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 681,
+          "cache_read_input_tokens": 83835
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:56.399137",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.653225999999999,
+        "total_duration_ms": 2936022,
+        "total_api_duration_ms": 655424,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10121,
+        "total_output_tokens": 31658,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 681,
+          "cache_read_input_tokens": 83835
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:56.409027",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.653225999999999,
+        "total_duration_ms": 2936022,
+        "total_api_duration_ms": 655424,
+        "total_lines_added": 428,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10121,
+        "total_output_tokens": 31658,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 681,
+          "cache_read_input_tokens": 83835
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:59.985497",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.6884212499999993,
+        "total_duration_ms": 2939619,
+        "total_api_duration_ms": 666706,
+        "total_lines_added": 435,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10133,
+        "total_output_tokens": 32155,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 497,
+          "cache_creation_input_tokens": 681,
+          "cache_read_input_tokens": 83835
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:18:59.993956",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.6884212499999993,
+        "total_duration_ms": 2939619,
+        "total_api_duration_ms": 666706,
+        "total_lines_added": 435,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10133,
+        "total_output_tokens": 32155,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 497,
+          "cache_creation_input_tokens": 681,
+          "cache_read_input_tokens": 83835
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:03.695363",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.6884212499999993,
+        "total_duration_ms": 2943304,
+        "total_api_duration_ms": 666706,
+        "total_lines_added": 435,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10133,
+        "total_output_tokens": 32155,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 782,
+          "cache_read_input_tokens": 84516
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:03.704293",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.6884212499999993,
+        "total_duration_ms": 2943304,
+        "total_api_duration_ms": 666706,
+        "total_lines_added": 435,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10133,
+        "total_output_tokens": 32155,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 782,
+          "cache_read_input_tokens": 84516
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:08.725592",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7243645499999993,
+        "total_duration_ms": 2948354,
+        "total_api_duration_ms": 675357,
+        "total_lines_added": 451,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10145,
+        "total_output_tokens": 32663,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 508,
+          "cache_creation_input_tokens": 782,
+          "cache_read_input_tokens": 84516
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:08.734775",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7243645499999993,
+        "total_duration_ms": 2948354,
+        "total_api_duration_ms": 675357,
+        "total_lines_added": 451,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10145,
+        "total_output_tokens": 32663,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 508,
+          "cache_creation_input_tokens": 782,
+          "cache_read_input_tokens": 84516
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:11.879171",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7243645499999993,
+        "total_duration_ms": 2951493,
+        "total_api_duration_ms": 675357,
+        "total_lines_added": 451,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10145,
+        "total_output_tokens": 32663,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 947,
+          "cache_read_input_tokens": 85298
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:11.887675",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7243645499999993,
+        "total_duration_ms": 2951493,
+        "total_api_duration_ms": 675357,
+        "total_lines_added": 451,
+        "total_lines_removed": 60
+      },
+      "context_window": {
+        "total_input_tokens": 10145,
+        "total_output_tokens": 32663,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 947,
+          "cache_read_input_tokens": 85298
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:15.001037",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7592561999999994,
+        "total_duration_ms": 2954640,
+        "total_api_duration_ms": 681545,
+        "total_lines_added": 465,
+        "total_lines_removed": 61
+      },
+      "context_window": {
+        "total_input_tokens": 10157,
+        "total_output_tokens": 33044,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 381,
+          "cache_creation_input_tokens": 947,
+          "cache_read_input_tokens": 85298
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:15.009868",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7592561999999994,
+        "total_duration_ms": 2954640,
+        "total_api_duration_ms": 681545,
+        "total_lines_added": 465,
+        "total_lines_removed": 61
+      },
+      "context_window": {
+        "total_input_tokens": 10157,
+        "total_output_tokens": 33044,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 381,
+          "cache_creation_input_tokens": 947,
+          "cache_read_input_tokens": 85298
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:18.707098",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7592561999999994,
+        "total_duration_ms": 2958334,
+        "total_api_duration_ms": 681545,
+        "total_lines_added": 465,
+        "total_lines_removed": 61
+      },
+      "context_window": {
+        "total_input_tokens": 10157,
+        "total_output_tokens": 33044,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 711,
+          "cache_read_input_tokens": 86245
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:18.715818",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7592561999999994,
+        "total_duration_ms": 2958334,
+        "total_api_duration_ms": 681545,
+        "total_lines_added": 465,
+        "total_lines_removed": 61
+      },
+      "context_window": {
+        "total_input_tokens": 10157,
+        "total_output_tokens": 33044,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 711,
+          "cache_read_input_tokens": 86245
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:24.783982",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7989019499999994,
+        "total_duration_ms": 2964387,
+        "total_api_duration_ms": 691204,
+        "total_lines_added": 489,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10169,
+        "total_output_tokens": 33782,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 738,
+          "cache_creation_input_tokens": 711,
+          "cache_read_input_tokens": 86245
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:24.793305",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7989019499999994,
+        "total_duration_ms": 2964387,
+        "total_api_duration_ms": 691204,
+        "total_lines_added": 489,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10169,
+        "total_output_tokens": 33782,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 738,
+          "cache_creation_input_tokens": 711,
+          "cache_read_input_tokens": 86245
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:28.456164",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7989019499999994,
+        "total_duration_ms": 2968071,
+        "total_api_duration_ms": 691204,
+        "total_lines_added": 489,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10169,
+        "total_output_tokens": 33782,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1367,
+          "cache_read_input_tokens": 86956
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:28.464971",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.7989019499999994,
+        "total_duration_ms": 2968071,
+        "total_api_duration_ms": 691204,
+        "total_lines_added": 489,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10169,
+        "total_output_tokens": 33782,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1367,
+          "cache_read_input_tokens": 86956
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:32.309464",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.8360909999999993,
+        "total_duration_ms": 2971947,
+        "total_api_duration_ms": 698687,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10181,
+        "total_output_tokens": 34178,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 396,
+          "cache_creation_input_tokens": 1367,
+          "cache_read_input_tokens": 86956
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:32.319035",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.8360909999999993,
+        "total_duration_ms": 2971947,
+        "total_api_duration_ms": 698687,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10181,
+        "total_output_tokens": 34178,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 396,
+          "cache_creation_input_tokens": 1367,
+          "cache_read_input_tokens": 86956
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:37.030577",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.8360909999999993,
+        "total_duration_ms": 2976659,
+        "total_api_duration_ms": 698687,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10181,
+        "total_output_tokens": 34178,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 5,
+          "cache_creation_input_tokens": 956,
+          "cache_read_input_tokens": 88323
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:37.040323",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.8360909999999993,
+        "total_duration_ms": 2976659,
+        "total_api_duration_ms": 698687,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10181,
+        "total_output_tokens": 34178,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 5,
+          "cache_creation_input_tokens": 956,
+          "cache_read_input_tokens": 88323
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:39.677373",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.871440899999999,
+        "total_duration_ms": 2979305,
+        "total_api_duration_ms": 705959,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10192,
+        "total_output_tokens": 34527,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 349,
+          "cache_creation_input_tokens": 956,
+          "cache_read_input_tokens": 88323
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:39.686430",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.871440899999999,
+        "total_duration_ms": 2979305,
+        "total_api_duration_ms": 705959,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10192,
+        "total_output_tokens": 34527,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 349,
+          "cache_creation_input_tokens": 956,
+          "cache_read_input_tokens": 88323
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:43.487053",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.871440899999999,
+        "total_duration_ms": 2983115,
+        "total_api_duration_ms": 705959,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10192,
+        "total_output_tokens": 34527,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 398,
+          "cache_read_input_tokens": 89279
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:43.496289",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.871440899999999,
+        "total_duration_ms": 2983115,
+        "total_api_duration_ms": 705959,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10192,
+        "total_output_tokens": 34527,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 398,
+          "cache_read_input_tokens": 89279
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:52.783651",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.914150099999999,
+        "total_duration_ms": 2992409,
+        "total_api_duration_ms": 718996,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10203,
+        "total_output_tokens": 35487,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 960,
+          "cache_creation_input_tokens": 398,
+          "cache_read_input_tokens": 89279
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:19:52.792974",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.914150099999999,
+        "total_duration_ms": 2992409,
+        "total_api_duration_ms": 718996,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10203,
+        "total_output_tokens": 35487,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 960,
+          "cache_creation_input_tokens": 398,
+          "cache_read_input_tokens": 89279
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:00.491127",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.914150099999999,
+        "total_duration_ms": 3000121,
+        "total_api_duration_ms": 718996,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10203,
+        "total_output_tokens": 35487,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1392,
+          "cache_read_input_tokens": 89677
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:00.501945",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.914150099999999,
+        "total_duration_ms": 3000121,
+        "total_api_duration_ms": 718996,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10203,
+        "total_output_tokens": 35487,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1392,
+          "cache_read_input_tokens": 89677
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:01.682673",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.947974199999999,
+        "total_duration_ms": 3001306,
+        "total_api_duration_ms": 727855,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10215,
+        "total_output_tokens": 35598,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 111,
+          "cache_creation_input_tokens": 1392,
+          "cache_read_input_tokens": 89677
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:01.692258",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.947974199999999,
+        "total_duration_ms": 3001306,
+        "total_api_duration_ms": 727855,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10215,
+        "total_output_tokens": 35598,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 12,
+          "output_tokens": 111,
+          "cache_creation_input_tokens": 1392,
+          "cache_read_input_tokens": 89677
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:06.577124",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.947974199999999,
+        "total_duration_ms": 3006199,
+        "total_api_duration_ms": 727855,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10215,
+        "total_output_tokens": 35598,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 769,
+          "cache_read_input_tokens": 91069
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:06.586573",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.947974199999999,
+        "total_duration_ms": 3006199,
+        "total_api_duration_ms": 727855,
+        "total_lines_added": 502,
+        "total_lines_removed": 62
+      },
+      "context_window": {
+        "total_input_tokens": 10215,
+        "total_output_tokens": 35598,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 769,
+          "cache_read_input_tokens": 91069
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:09.694470",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.983011649999999,
+        "total_duration_ms": 3009326,
+        "total_api_duration_ms": 735807,
+        "total_lines_added": 505,
+        "total_lines_removed": 64
+      },
+      "context_window": {
+        "total_input_tokens": 10226,
+        "total_output_tokens": 35918,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 320,
+          "cache_creation_input_tokens": 769,
+          "cache_read_input_tokens": 91069
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:09.704118",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.983011649999999,
+        "total_duration_ms": 3009326,
+        "total_api_duration_ms": 735807,
+        "total_lines_added": 505,
+        "total_lines_removed": 64
+      },
+      "context_window": {
+        "total_input_tokens": 10226,
+        "total_output_tokens": 35918,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 320,
+          "cache_creation_input_tokens": 769,
+          "cache_read_input_tokens": 91069
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:13.499786",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.983011649999999,
+        "total_duration_ms": 3013125,
+        "total_api_duration_ms": 735807,
+        "total_lines_added": 505,
+        "total_lines_removed": 64
+      },
+      "context_window": {
+        "total_input_tokens": 10226,
+        "total_output_tokens": 35918,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 596,
+          "cache_read_input_tokens": 91838
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:13.510405",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 2.983011649999999,
+        "total_duration_ms": 3013125,
+        "total_api_duration_ms": 735807,
+        "total_lines_added": 505,
+        "total_lines_removed": 64
+      },
+      "context_window": {
+        "total_input_tokens": 10226,
+        "total_output_tokens": 35918,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 596,
+          "cache_read_input_tokens": 91838
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:15.047095",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.016761049999999,
+        "total_duration_ms": 3014681,
+        "total_api_duration_ms": 741098,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10237,
+        "total_output_tokens": 36180,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 262,
+          "cache_creation_input_tokens": 596,
+          "cache_read_input_tokens": 91838
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:15.057677",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.016761049999999,
+        "total_duration_ms": 3014681,
+        "total_api_duration_ms": 741098,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10237,
+        "total_output_tokens": 36180,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 262,
+          "cache_creation_input_tokens": 596,
+          "cache_read_input_tokens": 91838
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:19.090122",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.016761049999999,
+        "total_duration_ms": 3018711,
+        "total_api_duration_ms": 741098,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10237,
+        "total_output_tokens": 36180,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 451,
+          "cache_read_input_tokens": 92434
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:19.099819",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.016761049999999,
+        "total_duration_ms": 3018711,
+        "total_api_duration_ms": 741098,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10237,
+        "total_output_tokens": 36180,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 451,
+          "cache_read_input_tokens": 92434
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:23.498176",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.051015499999999,
+        "total_duration_ms": 3023120,
+        "total_api_duration_ms": 749442,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10248,
+        "total_output_tokens": 36500,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 320,
+          "cache_creation_input_tokens": 451,
+          "cache_read_input_tokens": 92434
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:23.507858",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.051015499999999,
+        "total_duration_ms": 3023120,
+        "total_api_duration_ms": 749442,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10248,
+        "total_output_tokens": 36500,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 320,
+          "cache_creation_input_tokens": 451,
+          "cache_read_input_tokens": 92434
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:26.869136",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.051015499999999,
+        "total_duration_ms": 3026486,
+        "total_api_duration_ms": 749442,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10248,
+        "total_output_tokens": 36500,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 369,
+          "cache_read_input_tokens": 92885
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:26.880756",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.051015499999999,
+        "total_duration_ms": 3026486,
+        "total_api_duration_ms": 749442,
+        "total_lines_added": 506,
+        "total_lines_removed": 65
+      },
+      "context_window": {
+        "total_input_tokens": 10248,
+        "total_output_tokens": 36500,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 369,
+          "cache_read_input_tokens": 92885
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:32.982035",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.089567749999999,
+        "total_duration_ms": 3032628,
+        "total_api_duration_ms": 758880,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10259,
+        "total_output_tokens": 37118,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 618,
+          "cache_creation_input_tokens": 369,
+          "cache_read_input_tokens": 92885
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:32.992350",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.089567749999999,
+        "total_duration_ms": 3032628,
+        "total_api_duration_ms": 758880,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10259,
+        "total_output_tokens": 37118,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 618,
+          "cache_creation_input_tokens": 369,
+          "cache_read_input_tokens": 92885
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:36.921686",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.089567749999999,
+        "total_duration_ms": 3036549,
+        "total_api_duration_ms": 758880,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10259,
+        "total_output_tokens": 37118,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1097,
+          "cache_read_input_tokens": 93254
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:36.932495",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.089567749999999,
+        "total_duration_ms": 3036549,
+        "total_api_duration_ms": 758880,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10259,
+        "total_output_tokens": 37118,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1097,
+          "cache_read_input_tokens": 93254
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:41.756896",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.126475699999999,
+        "total_duration_ms": 3041393,
+        "total_api_duration_ms": 767582,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10270,
+        "total_output_tokens": 37437,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 319,
+          "cache_creation_input_tokens": 1097,
+          "cache_read_input_tokens": 93254
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:41.766948",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.126475699999999,
+        "total_duration_ms": 3041393,
+        "total_api_duration_ms": 767582,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10270,
+        "total_output_tokens": 37437,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 319,
+          "cache_creation_input_tokens": 1097,
+          "cache_read_input_tokens": 93254
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:45.449829",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.126475699999999,
+        "total_duration_ms": 3045068,
+        "total_api_duration_ms": 767582,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10270,
+        "total_output_tokens": 37437,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 368,
+          "cache_read_input_tokens": 94351
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:45.461103",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.126475699999999,
+        "total_duration_ms": 3045068,
+        "total_api_duration_ms": 767582,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10270,
+        "total_output_tokens": 37437,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 368,
+          "cache_read_input_tokens": 94351
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:46.216390",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.157888999999999,
+        "total_duration_ms": 3045868,
+        "total_api_duration_ms": 772001,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10281,
+        "total_output_tokens": 37550,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 113,
+          "cache_creation_input_tokens": 368,
+          "cache_read_input_tokens": 94351
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:46.226853",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.157888999999999,
+        "total_duration_ms": 3045868,
+        "total_api_duration_ms": 772001,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 10281,
+        "total_output_tokens": 37550,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 113,
+          "cache_creation_input_tokens": 368,
+          "cache_read_input_tokens": 94351
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:56.324485",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.177138999999999,
+        "total_duration_ms": 3055959,
+        "total_api_duration_ms": 773451,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 29371,
+        "total_output_tokens": 37582,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 9845,
+          "cache_read_input_tokens": 94719
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:20:56.334659",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.177138999999999,
+        "total_duration_ms": 3055959,
+        "total_api_duration_ms": 773451,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 29371,
+        "total_output_tokens": 37582,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 9845,
+          "cache_read_input_tokens": 94719
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:01.460395",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.249376449999999,
+        "total_duration_ms": 3061090,
+        "total_api_duration_ms": 785549,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 29382,
+        "total_output_tokens": 38040,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 458,
+          "cache_creation_input_tokens": 9845,
+          "cache_read_input_tokens": 94719
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:01.470585",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.249376449999999,
+        "total_duration_ms": 3061090,
+        "total_api_duration_ms": 785549,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 29382,
+        "total_output_tokens": 38040,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 458,
+          "cache_creation_input_tokens": 9845,
+          "cache_read_input_tokens": 94719
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:05.177765",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.249376449999999,
+        "total_duration_ms": 3064801,
+        "total_api_duration_ms": 785549,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 29382,
+        "total_output_tokens": 38040,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 506,
+          "cache_read_input_tokens": 104564
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:05.189045",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.249376449999999,
+        "total_duration_ms": 3064801,
+        "total_api_duration_ms": 785549,
+        "total_lines_added": 518,
+        "total_lines_removed": 68
+      },
+      "context_window": {
+        "total_input_tokens": 29382,
+        "total_output_tokens": 38040,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 506,
+          "cache_read_input_tokens": 104564
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:09.342405",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.288301149999999,
+        "total_duration_ms": 3068980,
+        "total_api_duration_ms": 793372,
+        "total_lines_added": 520,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29393,
+        "total_output_tokens": 38415,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 375,
+          "cache_creation_input_tokens": 506,
+          "cache_read_input_tokens": 104564
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:09.353352",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.288301149999999,
+        "total_duration_ms": 3068980,
+        "total_api_duration_ms": 793372,
+        "total_lines_added": 520,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29393,
+        "total_output_tokens": 38415,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 375,
+          "cache_creation_input_tokens": 506,
+          "cache_read_input_tokens": 104564
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:12.986815",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.288301149999999,
+        "total_duration_ms": 3072614,
+        "total_api_duration_ms": 793372,
+        "total_lines_added": 520,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29393,
+        "total_output_tokens": 38415,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 654,
+          "cache_read_input_tokens": 105070
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:12.997379",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.288301149999999,
+        "total_duration_ms": 3072614,
+        "total_api_duration_ms": 793372,
+        "total_lines_added": 520,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29393,
+        "total_output_tokens": 38415,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 2,
+          "cache_creation_input_tokens": 654,
+          "cache_read_input_tokens": 105070
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:41.404720",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3451076499999988,
+        "total_duration_ms": 3101032,
+        "total_api_duration_ms": 825355,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29404,
+        "total_output_tokens": 39935,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1520,
+          "cache_creation_input_tokens": 654,
+          "cache_read_input_tokens": 105070
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:41.415839",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3451076499999988,
+        "total_duration_ms": 3101032,
+        "total_api_duration_ms": 825355,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29404,
+        "total_output_tokens": 39935,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1520,
+          "cache_creation_input_tokens": 654,
+          "cache_read_input_tokens": 105070
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:45.760084",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3451076499999988,
+        "total_duration_ms": 3105387,
+        "total_api_duration_ms": 825355,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29404,
+        "total_output_tokens": 39935,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1559,
+          "cache_read_input_tokens": 105724
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:45.772067",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3451076499999988,
+        "total_duration_ms": 3105387,
+        "total_api_duration_ms": 825355,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29404,
+        "total_output_tokens": 39935,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 1559,
+          "cache_read_input_tokens": 105724
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:46.897952",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3847890999999986,
+        "total_duration_ms": 3106548,
+        "total_api_duration_ms": 830820,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29415,
+        "total_output_tokens": 40074,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 139,
+          "cache_creation_input_tokens": 1559,
+          "cache_read_input_tokens": 105724
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:46.908908",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3847890999999986,
+        "total_duration_ms": 3106548,
+        "total_api_duration_ms": 830820,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 29415,
+        "total_output_tokens": 40074,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 139,
+          "cache_creation_input_tokens": 1559,
+          "cache_read_input_tokens": 105724
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:51.785904",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3860300999999984,
+        "total_duration_ms": 3111398,
+        "total_api_duration_ms": 831931,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30496,
+        "total_output_tokens": 40106,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 5,
+          "cache_creation_input_tokens": 908,
+          "cache_read_input_tokens": 107283
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:51.797632",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.3860300999999984,
+        "total_duration_ms": 3111398,
+        "total_api_duration_ms": 831931,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30496,
+        "total_output_tokens": 40106,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 5,
+          "cache_creation_input_tokens": 908,
+          "cache_read_input_tokens": 107283
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:56.700962",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.426992999999998,
+        "total_duration_ms": 3116323,
+        "total_api_duration_ms": 840242,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30507,
+        "total_output_tokens": 40462,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 356,
+          "cache_creation_input_tokens": 908,
+          "cache_read_input_tokens": 107283
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:21:56.711659",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.426992999999998,
+        "total_duration_ms": 3116323,
+        "total_api_duration_ms": 840242,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30507,
+        "total_output_tokens": 40462,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 356,
+          "cache_creation_input_tokens": 908,
+          "cache_read_input_tokens": 107283
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:00.166933",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.426992999999998,
+        "total_duration_ms": 3119790,
+        "total_api_duration_ms": 840242,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30507,
+        "total_output_tokens": 40462,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 405,
+          "cache_read_input_tokens": 108191
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:00.178030",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.426992999999998,
+        "total_duration_ms": 3119790,
+        "total_api_duration_ms": 840242,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30507,
+        "total_output_tokens": 40462,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 3,
+          "cache_creation_input_tokens": 405,
+          "cache_read_input_tokens": 108191
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:00.807055",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.462442049999998,
+        "total_duration_ms": 3120435,
+        "total_api_duration_ms": 844301,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30518,
+        "total_output_tokens": 40558,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 96,
+          "cache_creation_input_tokens": 405,
+          "cache_read_input_tokens": 108191
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:00.818660",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.462442049999998,
+        "total_duration_ms": 3120435,
+        "total_api_duration_ms": 844301,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30518,
+        "total_output_tokens": 40558,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 96,
+          "cache_creation_input_tokens": 405,
+          "cache_read_input_tokens": 108191
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:03.886238",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.463048049999998,
+        "total_duration_ms": 3123509,
+        "total_api_duration_ms": 845445,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30964,
+        "total_output_tokens": 40590,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 251,
+          "cache_read_input_tokens": 108596
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:03.897493",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.463048049999998,
+        "total_duration_ms": 3123509,
+        "total_api_duration_ms": 845445,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30964,
+        "total_output_tokens": 40590,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 1,
+          "cache_creation_input_tokens": 251,
+          "cache_read_input_tokens": 108596
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:22.082293",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.511031099999998,
+        "total_duration_ms": 3141689,
+        "total_api_duration_ms": 866608,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30975,
+        "total_output_tokens": 41552,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 962,
+          "cache_creation_input_tokens": 251,
+          "cache_read_input_tokens": 108596
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "[Sonnet 4.5] \ud83d\udcad No session data",
+    "error": "Session file .claude/data/sessions/aa3f787d-88f6-4106-bd55-f2dce4491e67.json does not exist"
+  },
+  {
+    "timestamp": "2025-12-26T13:22:22.093725",
+    "version": "v4",
+    "input_data": {
+      "session_id": "aa3f787d-88f6-4106-bd55-f2dce4491e67",
+      "transcript_path": "/Users/tmoore/.claude/projects/-Users-tmoore-workspace--frameworks-CodableSQLite/aa3f787d-88f6-4106-bd55-f2dce4491e67.jsonl",
+      "cwd": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+      "model": {
+        "id": "claude-sonnet-4-5-20250929",
+        "display_name": "Sonnet 4.5"
+      },
+      "workspace": {
+        "current_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite",
+        "project_dir": "/Users/tmoore/workspace/_frameworks/CodableSQLite"
+      },
+      "version": "2.0.76",
+      "output_style": {
+        "name": "default"
+      },
+      "cost": {
+        "total_cost_usd": 3.511031099999998,
+        "total_duration_ms": 3141689,
+        "total_api_duration_ms": 866608,
+        "total_lines_added": 677,
+        "total_lines_removed": 70
+      },
+      "context_window": {
+        "total_input_tokens": 30975,
+        "total_output_tokens": 41552,
+        "context_window_size": 200000,
+        "current_usage": {
+          "input_tokens": 11,
+          "output_tokens": 962,
+          "cache_creation_input_tokens": 251,
+          "cache_read_input_tokens": 108596
+        }
+      },
+      "exceeds_200k_tokens": false
+    },
+    "status_line_output": "\u001b[36m[Sonnet 4.5]\u001b[0m \u001b[90m\ud83d\udcad No session data\u001b[0m"
   }
 ]

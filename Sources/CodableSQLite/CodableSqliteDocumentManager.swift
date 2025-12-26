@@ -1,12 +1,13 @@
 import Foundation
 import SQLite3
 
-public class CodableSqliteDocumentManager {
-    private let fileManager: FileManager
+// Swift 6: Make this an actor to prevent data races on the documents dictionary
+// This is backwards compatible with Swift 5 which also supports actors
+public actor CodableSqliteDocumentManager {
+    private nonisolated(unsafe) let fileManager: FileManager
     private var documents: [String: SQLDocument] = [:]
 
-
-    public nonisolated init(fileManager: FileManager = FileManager.default) {
+    public init(fileManager: FileManager = FileManager.default) {
         self.fileManager = fileManager
     }
 
@@ -45,7 +46,7 @@ public class CodableSqliteDocumentManager {
         return file
     }
 
-    private func verifyFileExists(at path: String) throws {
+    private nonisolated func verifyFileExists(at path: String) throws {
         if !fileManager.fileExists(atPath: path) {
             throw CodableSQLError.fileNotFound
         }
