@@ -1,11 +1,10 @@
 import Foundation
 import CodableSQLite
 
-struct ExampleStruct: Codable, MutableSQLType {
+struct ExampleStruct: Codable {
     var id: Int?
     var name: String
     var value: Float
-
-    static var primaryKey = "id"
+    var value2: Int?
 
 }

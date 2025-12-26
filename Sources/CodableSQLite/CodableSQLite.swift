@@ -85,33 +85,11 @@ public actor CodableSQLite: CodableSQLiteAPI {
         sqlite3_close_v2(file)
     }
 
-    private func bind(bindings: [Any], statement: OpaquePointer) throws {
+    private func bind(bindings: [Bindable], statement: OpaquePointer) throws {
         for (index, binding) in bindings.enumerated() {
             let currentIndex = Int32(index + 1)
             var result: Int32 = 0
-            switch binding {
-            case let value as Int:
-                result = sqlite3_bind_int(statement, currentIndex, Int32(value))
-            case let value as Int32:
-                result = sqlite3_bind_int(statement, currentIndex, value)
-            case let value as UInt:
-                result = sqlite3_bind_int(statement, currentIndex, Int32(value))
-            case let value as UInt32:
-                result = sqlite3_bind_int(statement, currentIndex, Int32(value))
-            case let value as Float:
-                result = sqlite3_bind_double(statement, currentIndex, Double(value))
-            case let value as Double:
-                result = sqlite3_bind_double(statement, currentIndex, value)
-            case let value as String:
-                result = sqlite3_bind_text(statement,
-                                           currentIndex,
-                                           (value as NSString).utf8String,
-                                           -1,
-                                           nil)
-
-            default:
-                break
-            }
+            result = binding.bind(statement: statement, index: currentIndex)
             if result != SQLITE_OK {
                 let message: String = String(cString: sqlite3_errstr(result))
                 throw(CodableSQLError.sqliteBindingError(message))

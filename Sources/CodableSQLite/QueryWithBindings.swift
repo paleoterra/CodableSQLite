@@ -3,9 +3,9 @@ import Foundation
 public class QueryWithBinding: QueryProtocol, QueryBindable {
     public let sql: String
     public let mutable: Bool
-    public let bindings: [Any]
+    public let bindings: [Bindable]
 
-    public init(sql: String, mutable: Bool = false, bindings: [Any]) {
+    public init(sql: String, mutable: Bool = false, bindings: [Bindable]) {
         self.sql = sql
         self.mutable = mutable
         self.bindings = bindings

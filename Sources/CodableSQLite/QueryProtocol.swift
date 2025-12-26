@@ -13,9 +13,9 @@ public protocol QueryProtocol {
 }
 
 public protocol QueryBindable {
-    var bindings: [Any] { get }
+    var bindings: [Bindable] { get }
 }
 
 public protocol QueryMultiBindable {
-    var bindings: [[Any]] { get }
+    var bindings: [[Bindable]] { get }
 }
