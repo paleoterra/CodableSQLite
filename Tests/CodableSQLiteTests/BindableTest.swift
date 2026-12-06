@@ -1,39 +1,24 @@
 import CodableSQLite
-import XCTest
+import Foundation
+import Testing
 
-final class BindableTest: XCTestCase {
+@Suite("Bindable")
+final class BindableTests {
+    let testObject: SQLDocument
+    let path: String
 
-    var testObject: SQLDocument!
-    var path: String = ""
-
-    override func setUp() async throws {
-        try await super.setUp()
-        path = try await createTemporarySQLFile()
+    init() async throws {
+        path = try await TemporaryFiles.makeDatabase()
         testObject = try await SQLDocument(path: path)
     }
 
-    func createTemporarySQLFile(name: String = "/bindable_test.sql") async throws -> String {
-        let path = temporarySQLFilePath(name: name)
-        let _ = try await SQLDocument(newfile: path)
-
-        addTeardownBlock {
-            do {
-                try FileManager.default.removeItem(atPath: path)
-                print("SQL Test file removed")
-            } catch {
-                XCTFail("Failed to delete file: \(error)")
-            }
-        }
-        return path
-    }
-
-    func temporarySQLFilePath(name: String) -> String {
-        "\(FileManager.default.temporaryDirectory.path)\(name)"
+    deinit {
+        TemporaryFiles.remove(path)
     }
 
     // MARK: - Integer Types Tests
 
-    func test_integerTypes_bindAndRetrieve() async throws {
+    @Test func integerTypes_bindAndRetrieve() async throws {
         // Create table with various integer columns
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_integers (id INTEGER PRIMARY KEY, int_val INTEGER, int32_val INTEGER, int64_val INTEGER, uint_val INTEGER, uint32_val INTEGER, uint64_val INTEGER, int16_val INTEGER, uint16_val INTEGER)",
@@ -64,29 +49,24 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_integers WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
+        #expect(results.count == 1)
         let row = results[0]
 
-        // Note: SQLite retrieval uses sqlite3_column_int which returns Int32
-        // So we cast to Int32 for comparison
-        XCTAssertEqual(row["int_val"] as? Int32, Int32(intVal))
-        XCTAssertEqual(row["int32_val"] as? Int32, int32Val)
-        XCTAssertEqual(row["int64_val"] as? Int32, Int32(int64Val))
-        XCTAssertEqual(row["uint_val"] as? Int32, Int32(uintVal))
+        // Integer columns are read back as Int64
+        #expect(row["int_val"] as? Int64 == Int64(intVal))
+        #expect(row["int32_val"] as? Int64 == Int64(int32Val))
+        #expect(row["int64_val"] as? Int64 == Int64(int64Val))
+        #expect(row["uint_val"] as? Int64 == Int64(uintVal))
 
-        // Critical: UInt32.max should not overflow when binding
-        // Note: sqlite3_column_int returns Int32, so large values wrap - this is a library limitation
-        // But the important part is that the binding doesn't crash or corrupt data
-        XCTAssertNotNil(row["uint32_val"])
+        // UInt32.max must not overflow when binding
+        #expect(row["uint32_val"] as? Int64 == Int64(uint32Val))
+        #expect(row["uint64_val"] as? Int64 == Int64(uint64Val))
 
-        // UInt64 value should be stored and retrieved
-        XCTAssertNotNil(row["uint64_val"])
-
-        XCTAssertEqual(row["int16_val"] as? Int32, Int32(int16Val))
-        XCTAssertEqual(row["uint16_val"] as? Int32, Int32(uint16Val))
+        #expect(row["int16_val"] as? Int64 == Int64(int16Val))
+        #expect(row["uint16_val"] as? Int64 == Int64(uint16Val))
     }
 
-    func test_uint32MaxValue_doesNotOverflow() async throws {
+    @Test func uint32MaxValue_doesNotOverflow() async throws {
         // This test specifically verifies the UInt32 overflow fix
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_uint32 (id INTEGER PRIMARY KEY, value INTEGER)",
@@ -106,14 +86,13 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT value FROM test_uint32 WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
-        // The value should be bound without crashing - retrieval will be as Int32 due to library limitation
-        XCTAssertNotNil(results[0]["value"])
+        #expect(results.count == 1)
+        #expect(results[0]["value"] as? Int64 == Int64(maxUInt32))
     }
 
     // MARK: - Floating Point Tests
 
-    func test_floatingPointTypes_bindAndRetrieve() async throws {
+    @Test func floatingPointTypes_bindAndRetrieve() async throws {
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_floats (id INTEGER PRIMARY KEY, float_val REAL, double_val REAL, cgfloat_val REAL)",
             mutable: true,
@@ -135,18 +114,18 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_floats WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
+        #expect(results.count == 1)
         let row = results[0]
 
         // Use approximate equality for floating point
-        XCTAssertEqual(row["float_val"] as? Double ?? 0, Double(floatVal), accuracy: 0.00001)
-        XCTAssertEqual(row["double_val"] as? Double ?? 0, doubleVal, accuracy: 0.00001)
-        XCTAssertEqual(row["cgfloat_val"] as? Double ?? 0, Double(cgFloatVal), accuracy: 0.00001)
+        #expect(abs((row["float_val"] as? Double ?? 0) - Double(floatVal)) < 0.00001)
+        #expect(abs((row["double_val"] as? Double ?? 0) - doubleVal) < 0.00001)
+        #expect(abs((row["cgfloat_val"] as? Double ?? 0) - Double(cgFloatVal)) < 0.00001)
     }
 
     // MARK: - String Tests
 
-    func test_string_bindAndRetrieve() async throws {
+    @Test func string_bindAndRetrieve() async throws {
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_strings (id INTEGER PRIMARY KEY, text TEXT)",
             mutable: true,
@@ -177,12 +156,12 @@ final class BindableTest: XCTestCase {
             )
             let results = try await testObject.executeQuery(query: selectQuery)
 
-            XCTAssertEqual(results.count, 1)
-            XCTAssertEqual(results[0]["text"] as? String, testString)
+            #expect(results.count == 1)
+            #expect(results[0]["text"] as? String == testString)
         }
     }
 
-    func test_string_memorySafety() async throws {
+    @Test func string_memorySafety() async throws {
         // This test verifies the SQLITE_TRANSIENT fix
         // The string should be copied by SQLite and remain valid even if Swift deallocates the original
         let createQuery = QueryWithBinding(
@@ -210,13 +189,13 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT text FROM test_memory WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
-        XCTAssertEqual(results[0]["text"] as? String, "Temporary string 1 that will be deallocated")
+        #expect(results.count == 1)
+        #expect(results[0]["text"] as? String == "Temporary string 1 that will be deallocated")
     }
 
     // MARK: - Optional Tests
 
-    func test_optionalInt_nilValue() async throws {
+    @Test func optionalInt_nilValue() async throws {
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_optional_int (id INTEGER PRIMARY KEY, value INTEGER)",
             mutable: true,
@@ -235,11 +214,11 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_optional_int WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
-        XCTAssertNil(results[0]["value"])
+        #expect(results.count == 1)
+        #expect(results[0]["value"] == nil)
     }
 
-    func test_optionalString_nilValue() async throws {
+    @Test func optionalString_nilValue() async throws {
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_optional_string (id INTEGER PRIMARY KEY, text TEXT)",
             mutable: true,
@@ -258,11 +237,11 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_optional_string WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
-        XCTAssertNil(results[0]["text"])
+        #expect(results.count == 1)
+        #expect(results[0]["text"] == nil)
     }
 
-    func test_optionalInt_nonNilValue() async throws {
+    @Test func optionalInt_nonNilValue() async throws {
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_optional_int_nonnull (id INTEGER PRIMARY KEY, value INTEGER)",
             mutable: true,
@@ -281,11 +260,11 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_optional_int_nonnull WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
-        XCTAssertEqual(results[0]["value"] as? Int32, 42)
+        #expect(results.count == 1)
+        #expect(results[0]["value"] as? Int64 == 42)
     }
 
-    func test_optionalString_nonNilValue() async throws {
+    @Test func optionalString_nonNilValue() async throws {
         let createQuery = QueryWithBinding(
             sql: "CREATE TABLE test_optional_string_nonnull (id INTEGER PRIMARY KEY, text TEXT)",
             mutable: true,
@@ -304,13 +283,13 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_optional_string_nonnull WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
-        XCTAssertEqual(results[0]["text"] as? String, "Hello, Optional!")
+        #expect(results.count == 1)
+        #expect(results[0]["text"] as? String == "Hello, Optional!")
     }
 
     // MARK: - Mixed Bindings Test
 
-    func test_mixedBindings_allTypesAtOnce() async throws {
+    @Test func mixedBindings_allTypesAtOnce() async throws {
         let createQuery = QueryWithBinding(
             sql: """
             CREATE TABLE test_mixed (
@@ -350,13 +329,13 @@ final class BindableTest: XCTestCase {
         let selectQuery = QueryWithBinding(sql: "SELECT * FROM test_mixed WHERE id = ?", bindings: [1])
         let results = try await testObject.executeQuery(query: selectQuery)
 
-        XCTAssertEqual(results.count, 1)
+        #expect(results.count == 1)
         let row = results[0]
 
-        XCTAssertEqual(row["int_val"] as? Int32, Int32(intVal))
-        XCTAssertEqual(row["float_val"] as? Double ?? 0, floatVal, accuracy: 0.001)
-        XCTAssertEqual(row["text_val"] as? String, textVal)
-        XCTAssertEqual(row["optional_int"] as? Int32, 789)
-        XCTAssertNil(row["optional_text"])
+        #expect(row["int_val"] as? Int64 == Int64(intVal))
+        #expect(abs((row["float_val"] as? Double ?? 0) - floatVal) < 0.001)
+        #expect(row["text_val"] as? String == textVal)
+        #expect(row["optional_int"] as? Int64 == 789)
+        #expect(row["optional_text"] == nil)
     }
 }

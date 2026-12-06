@@ -1,36 +1,30 @@
-// swift-tools-version:5.9
-// The swift-tools-version declares the minimum version of Swift required to build this package.
-// Requires Swift 5.9+ for proper async/await and actor support
+// swift-tools-version:6.0
 
 import PackageDescription
-
-let swiftSettings: [SwiftSetting] = [
-    // Enable Swift 6 language mode for strict concurrency checking when available
-    .enableUpcomingFeature("StrictConcurrency"),
-    .enableExperimentalFeature("StrictConcurrency", .when(configuration: .debug))
-]
 
 let package = Package(
     name: "CodableSQLite",
     platforms: [
-        .macOS(.v11),
-        .iOS(.v14)
+        .macOS(.v13),
+        .iOS(.v16),
+        .tvOS(.v16),
+        .watchOS(.v9),
+        .visionOS(.v1)
     ],
     products: [
         .library(
             name: "CodableSQLite",
             targets: ["CodableSQLite"])
     ],
-    dependencies: [
-    ],
     targets: [
         .target(
             name: "CodableSQLite",
-            dependencies: [],
-            swiftSettings: swiftSettings),
+            resources: [
+                .copy("Resources/PrivacyInfo.xcprivacy")
+            ]),
         .testTarget(
             name: "CodableSQLiteTests",
-            dependencies: ["CodableSQLite"],
-            swiftSettings: swiftSettings)
-    ]
+            dependencies: ["CodableSQLite"])
+    ],
+    swiftLanguageModes: [.v6]
 )

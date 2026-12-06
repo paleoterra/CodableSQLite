@@ -1,6 +1,6 @@
 import Foundation
 
-class MockFileManager: FileManager {
+final class MockFileManager: FileManager, @unchecked Sendable {
 
     var fileExistsAtPathOverrideValue: Bool?
     override func fileExists(atPath path: String) -> Bool {

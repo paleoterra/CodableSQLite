@@ -1,121 +1,164 @@
 import CodableSQLite
 import Foundation
-import XCTest
+import Testing
 
-class CodableSqliteDocumentManagerTest: XCTestCase {
-    var testObject: CodableSqliteDocumentManager!
-    var mockFileManager = MockFileManager()
+@Suite("CodableSqliteDocumentManager")
+struct CodableSqliteDocumentManagerTests {
 
-    override func setUp() async throws {
-        try await super.setUp()
-        testObject = CodableSqliteDocumentManager(fileManager: mockFileManager)
-    }
-
-    private func createTemporaryFile() throws -> String {
-        let path = "\(FileManager.default.temporaryDirectory.path)temp.txt"
-        if !FileManager.default.createFile(atPath: path, contents: Data()) {
-            throw CodableSQLError.failedToOpen
-        }
-        addTeardownBlock {
-            do {
-                try FileManager.default.removeItem(atPath: path)
-                print("Test file removed")
-            } catch {
-                XCTFail("Failed to delete file")
-            }
-        }
-        return path
-    }
-
-    private func createTemporarySQLFile(name: String = "temp.sql") async throws -> String {
-        let path = temporarySQLFilePath(name: name)
-        let _ = try await SQLDocument(newfile: path)
-
-        addTeardownBlock {
-            do {
-                try FileManager.default.removeItem(atPath: path)
-                print("SQL Test file removed")
-            } catch {
-                XCTFail("Failed to delete file")
-            }
-        }
-        return path
-    }
-
-    private func temporarySQLFilePath(name: String) -> String {
-        "\(FileManager.default.temporaryDirectory.path)\(name)"
-    }
-
-    func test_init() {
-        XCTAssertNotNil(testObject)
-    }
-
-    func test_documentAt_givenInvalidPath_thenThrow() async throws {
+    @Test func documentFor_givenInvalidPath_thenThrowFileNotFound() async {
+        let mockFileManager = MockFileManager()
         mockFileManager.fileExistsAtPathOverrideValue = false
-        do {
-            let _ = try await testObject.document(for: "test/path")
-        } catch CodableSQLError.fileNotFound {
-            return
-        }
-        XCTFail()
-    }
+        let testObject = CodableSqliteDocumentManager(fileManager: mockFileManager)
 
-    func test_documentAt_givenValidPathWithNonSQLFile_thenThrow() async throws {
-        let tempFile = try createTemporaryFile()
-        do {
-            let _ = try await SQLDocument(path: tempFile)
-        } catch CodableSQLError.failedToOpen {
-            return
-        } catch {
-            XCTFail()
+        await #expect(throws: CodableSQLError.fileNotFound) {
+            _ = try await testObject.document(for: "test/path")
         }
     }
 
-    func test_documentAt_givenValidPathWithSQLFile_thenSucceed() async throws {
-        let tempFile = try await createTemporarySQLFile()
-        do {
-            let _ = try await SQLDocument(path: tempFile)
-        } catch {
-            XCTFail()
+    @Test func documentAt_givenValidPathWithNonSQLFile_thenThrowInvalidFile() async throws {
+        let tempFile = try TemporaryFiles.makeFile(content: "Not a SQLite database")
+        defer { TemporaryFiles.remove(tempFile) }
+
+        await #expect(throws: CodableSQLError.invalidFile) {
+            _ = try await SQLDocument(path: tempFile)
         }
     }
 
-    func test_documentFor_givenDocumentExists_thenReturnSameDocument() async throws {
-        let tempfilePath = try createTemporaryFile()
-        let document1 = try await testObject.document(for: tempfilePath)
-        let document2 = try await testObject.document(for: tempfilePath)
-        XCTAssertTrue(document1 === document2)
+    @Test func documentAt_givenValidPathWithSQLFile_thenSucceed() async throws {
+        let tempFile = try await TemporaryFiles.makeDatabase()
+        defer { TemporaryFiles.remove(tempFile) }
+
+        _ = try await SQLDocument(path: tempFile)
     }
 
-    func test_documentFor_givenTwoDocumentExists_thenReturnDifferntDocuments() async throws {
-        let tempfilePath = try await createTemporarySQLFile()
-        let tempfilePath2 = try await createTemporarySQLFile(name: "temp2.sql")
-        let document1 = try await testObject.document(for: tempfilePath)
-        let document2 = try await testObject.document(for: tempfilePath2)
-        let document3 = try await testObject.document(for: tempfilePath2)
-        XCTAssertFalse(document1 === document2)
-        XCTAssertFalse(document1 === document3)
-        XCTAssertTrue(document2 === document3)
+    @Test func documentFor_givenDocumentExists_thenReturnSameDocument() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try await TemporaryFiles.makeDatabase()
+        defer { TemporaryFiles.remove(path) }
+
+        let document1 = try await testObject.document(for: path)
+        let document2 = try await testObject.document(for: path)
+        #expect(document1 === document2)
     }
 
-    func test_newDocumentAt_givenPath_thenCreateFile() async throws {
-        let tempPath = temporarySQLFilePath(name: "/test.sql")
-        let _ = try await testObject.newDocument(at: tempPath)
-        XCTAssertTrue(FileManager.default.fileExists(atPath: tempPath))
-        try FileManager.default.removeItem(atPath: tempPath)
+    @Test func documentFor_givenTwoDocuments_thenReturnDifferentDocuments() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path1 = try await TemporaryFiles.makeDatabase()
+        let path2 = try await TemporaryFiles.makeDatabase()
+        defer { TemporaryFiles.remove(path1, path2) }
+
+        let document1 = try await testObject.document(for: path1)
+        let document2 = try await testObject.document(for: path2)
+        let document3 = try await testObject.document(for: path2)
+        #expect(document1 !== document2)
+        #expect(document1 !== document3)
+        #expect(document2 === document3)
     }
 
-    func test_newDocumentAt_givenPathTwice_thenCreateFileOnce() async throws {
-        let tempPath = temporarySQLFilePath(name: "/test.sql")
-        let document1 = try await testObject.newDocument(at: tempPath)
-        let document2 = try await testObject.newDocument(at: tempPath)
-        XCTAssertTrue(FileManager.default.fileExists(atPath: tempPath))
-        try FileManager.default.removeItem(atPath: tempPath)
-        XCTAssertTrue(document1 === document2)
+    @Test func newDocumentAt_givenPath_thenCreateFile() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = TemporaryFiles.uniquePath()
+        defer { TemporaryFiles.remove(path) }
+
+        _ = try await testObject.newDocument(at: path)
+        #expect(FileManager.default.fileExists(atPath: path))
     }
 
-    func test_createNewDocument_givenDocumentAlreadyExists_thenReturn() async throws {
-        let tempPath = try await createTemporarySQLFile()
-        let _ = try await testObject.newDocument(at: tempPath)
+    @Test func newDocumentAt_givenPathTwice_thenReturnSameDocument() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = TemporaryFiles.uniquePath()
+        defer { TemporaryFiles.remove(path) }
+
+        let document1 = try await testObject.newDocument(at: path)
+        let document2 = try await testObject.newDocument(at: path)
+        #expect(FileManager.default.fileExists(atPath: path))
+        #expect(document1 === document2)
+    }
+
+    @Test func newDocumentAt_givenExistingDatabase_thenOpenIt() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try await TemporaryFiles.makeDatabase()
+        defer { TemporaryFiles.remove(path) }
+
+        _ = try await testObject.newDocument(at: path)
+    }
+
+    @Test func documentFor_givenNonSQLiteFile_thenThrowInvalidFile() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try TemporaryFiles.makeFile(content: "Not a SQLite database")
+        defer { TemporaryFiles.remove(path) }
+
+        await #expect(throws: CodableSQLError.invalidFile) {
+            _ = try await testObject.document(for: path)
+        }
+    }
+
+    @Test func newDocumentAt_givenNonSQLiteFile_thenThrowInvalidFile() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try TemporaryFiles.makeFile(content: "Not a SQLite database")
+        defer { TemporaryFiles.remove(path) }
+
+        await #expect(throws: CodableSQLError.invalidFile) {
+            _ = try await testObject.newDocument(at: path)
+        }
+    }
+
+    @Test func documentFor_givenFailedOpen_thenFailureIsNotCachedAndRetrySucceeds() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try TemporaryFiles.makeFile(content: "Not a SQLite database")
+        defer { TemporaryFiles.remove(path) }
+
+        await #expect(throws: CodableSQLError.invalidFile) {
+            _ = try await testObject.document(for: path)
+        }
+
+        // Replace the bad file with a real database at the same path.
+        try FileManager.default.removeItem(atPath: path)
+        _ = try await SQLDocument(newfile: path)
+
+        let document = try await testObject.document(for: path)
+        let rows = try await document.executeQuery(query: Query(sql: "SELECT 1 AS one"))
+        #expect(rows.count == 1)
+    }
+
+    @Test func documentFor_givenConcurrentFailedOpens_thenAllThrowAndRetrySucceeds() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try TemporaryFiles.makeFile(content: "Not a SQLite database")
+        defer { TemporaryFiles.remove(path) }
+
+        let failures = await withTaskGroup(of: Bool.self) { group in
+            for _ in 0..<10 {
+                group.addTask {
+                    do {
+                        _ = try await testObject.document(for: path)
+                        return false
+                    } catch CodableSQLError.invalidFile {
+                        return true
+                    } catch {
+                        return false
+                    }
+                }
+            }
+            return await group.reduce(0) { $0 + ($1 ? 1 : 0) }
+        }
+        #expect(failures == 10)
+
+        try FileManager.default.removeItem(atPath: path)
+        _ = try await SQLDocument(newfile: path)
+        _ = try await testObject.document(for: path)
+    }
+
+    @Test func newDocumentAt_givenFailedOpen_thenRetrySucceeds() async throws {
+        let testObject = CodableSqliteDocumentManager()
+        let path = try TemporaryFiles.makeFile(content: "Not a SQLite database")
+        defer { TemporaryFiles.remove(path) }
+
+        await #expect(throws: CodableSQLError.invalidFile) {
+            _ = try await testObject.newDocument(at: path)
+        }
+
+        try FileManager.default.removeItem(atPath: path)
+        _ = try await testObject.newDocument(at: path)
+        #expect(FileManager.default.fileExists(atPath: path))
     }
 }
