@@ -1,6 +1,5 @@
 import Foundation
 
-// Swift 6: Errors must be Sendable
 public enum CodableSQLError: Error, Sendable, Equatable {
     case sqliteError(String)
     case sqliteStatementError(String)

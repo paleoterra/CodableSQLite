@@ -2,12 +2,14 @@ import Foundation
 import OSLog
 import SQLite3
 
+@available(*, deprecated, message: "Use SQLDocument instead. CodableSQLiteAPI will be removed in the next major version.")
 public protocol CodableSQLiteAPI {
     func setFile(path: String) async throws
     func executeDataQuery(query: QueryProtocol) async throws -> Data
     func executeQuery(query: QueryProtocol) async throws -> [[String: any Codable & Sendable]]
 }
 
+@available(*, deprecated, message: "Use SQLDocument instead. CodableSQLite will be removed in the next major version.")
 public actor CodableSQLite: CodableSQLiteAPI {
     var filePath: String?
 
@@ -41,6 +43,12 @@ public actor CodableSQLite: CodableSQLiteAPI {
             throw(CodableSQLError.sqliteStatementError(message))
         }
 
+        // Always release the statement and connection, including when a later step throws.
+        defer {
+            sqlite3_finalize(stmt)
+            closeDB(theFile)
+        }
+
         if prepareResult != SQLITE_OK {
             try processSQLiteError(file: theFile)
         }
@@ -58,8 +66,6 @@ public actor CodableSQLite: CodableSQLiteAPI {
         if error != SQLITE_OK && error != SQLITE_DONE {
             try processSQLiteError(file: theFile)
         }
-        sqlite3_finalize(stmt)
-        closeDB(theFile)
         return rowData
     }
 
@@ -76,7 +82,6 @@ public actor CodableSQLite: CodableSQLiteAPI {
 
     private func processSQLiteError(file: OpaquePointer) throws {
         let message: String = String(cString: sqlite3_errmsg(file))
-        closeDB(file)
         throw(CodableSQLError.sqliteError(message))
     }
 

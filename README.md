@@ -85,6 +85,8 @@ let rows = try await document.executeQuery(query: select)
 // [["id": 1, "name": "Ada", "score": 99.5]]
 ```
 
+> Each query runs a single SQL statement. If you pass several statements separated by `;`, SQLite runs only the first. SQL containing no statement (an empty string or only a comment) throws `CodableSQLError.sqliteStatementError`.
+
 ### Getting JSON
 
 `executeDataQuery(query:)` returns the result as pretty-printed JSON `Data`, ready to decode into your own `Codable` types:
@@ -128,6 +130,10 @@ let created = try await manager.newDocument(at: "/path/to/other.sqlite")
 ### Errors
 
 Failures are reported as `CodableSQLError`: `sqliteError`, `sqliteStatementError`, `sqliteBindingError`, `fileNotFound`, `decodeFailure`, `failedToOpen`, and `invalidFile`.
+
+## Deprecated
+
+The `CodableSQLite` actor and the `CodableSQLiteAPI` protocol are deprecated in favor of `SQLDocument`, which supports everything they do plus writes. They will be removed in the next major version.
 
 ## Concurrency
 

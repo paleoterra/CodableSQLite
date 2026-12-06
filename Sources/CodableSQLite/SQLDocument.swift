@@ -79,9 +79,10 @@ public actor SQLDocument {
 
     // MARK: - Error
 
+    /// Throws the connection's current error. It does not close the connection; callers own
+    /// it (via `defer` in `executeQuery`), and closing it twice is undefined behavior.
     private func processSQLiteError(file: OpaquePointer) throws {
         let message: String = String(cString: sqlite3_errmsg(file))
-        closeDB(file)
         throw(CodableSQLError.sqliteError(message))
     }
 
@@ -171,7 +172,11 @@ public actor SQLDocument {
             nil)
 
         if prepareResult != SQLITE_OK {
-            try processSQLiteError(file: file)
+            // Not yet covered by executeQuery's defer, so close the connection here.
+            let message: String = String(cString: sqlite3_errmsg(file))
+            sqlite3_finalize(theStmt)
+            closeDB(file)
+            throw(CodableSQLError.sqliteError(message))
         }
 
         guard let stmt = theStmt else {
